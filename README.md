@@ -313,8 +313,8 @@ Sensor RAW → BLC → Demosaic → AWB → AEC → 降噪 → 锐化 → Gamma 
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [Mesa3D/mesa](https://github.com/Mesa3D/mesa) | ⭐5.3K | 开源 GL/Vulkan 实现 |
-| [wayland-project/weston](https://github.com/wayland-project/weston) | ⭐1.5K | Wayland 合成器参考 |
+| [mesa/mesa](https://gitlab.freedesktop.org/mesa/mesa) | ⭐708 | 开源 GL/Vulkan 实现（已迁 GitLab） |
+| [wayland/weston](https://gitlab.freedesktop.org/wayland/weston) | ⭐136 | Wayland 合成器参考（已迁 GitLab） |
 | [drm_hwcomposer](https://github.com/dinghuang/drm_hwcomposer) | - | Android HWComposer |
 | [ai-games/angle](https://github.com/google/angle) | ⭐4.2K | ANGLE GLES→Vulkan/Metal |
 
