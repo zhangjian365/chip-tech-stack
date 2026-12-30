@@ -73,7 +73,6 @@
 | 项目 | Stars | 说明 |
 |------|-------|------|
 | [ARM-software/arm-trusted-firmware](https://github.com/ARM-software/arm-trusted-firmware) | ⭐2.3K | TF-A 官方镜像，Secure Monitor |
-| [ARM-software/tf-a-tests](https://github.com/ARM-software/tf-a-tests) | - | TF-A 测试套件 |
 | [ARM-software/arm-trusted-firmware/wiki](https://github.com/ARM-software/arm-trusted-firmware/wiki) | - | 官方文档 |
 
 ### ATF 关键组件
@@ -231,7 +230,6 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [msm_media_driver](https://github.com/andersson/msm_media_driver) | ⭐1.2K | 高通视频驱动 |
 | [mediatek_camera](https://github.com/mediatek-labs/blocklyduino-for-linkit) | - | 联发科 Camera |
 
 ### Linux V4L2 子系统
@@ -315,7 +313,6 @@ Sensor RAW → BLC → Demosaic → AWB → AEC → 降噪 → 锐化 → Gamma 
 |------|-------|------|
 | [mesa/mesa](https://gitlab.freedesktop.org/mesa/mesa) | ⭐708 | 开源 GL/Vulkan 实现（已迁 GitLab） |
 | [wayland/weston](https://gitlab.freedesktop.org/wayland/weston) | ⭐136 | Wayland 合成器参考（已迁 GitLab） |
-| [drm_hwcomposer](https://github.com/dinghuang/drm_hwcomposer) | - | Android HWComposer |
 | [ai-games/angle](https://github.com/google/angle) | ⭐4.2K | ANGLE GLES→Vulkan/Metal |
 
 ### Linux 图形栈架构
@@ -670,20 +667,17 @@ openclaw/
 |------|-------|------|
 | [torvalds/linux](https://github.com/torvalds/linux) | 222K | Linux内核主分支，含EAS/Schedutil |
 | [rtic-rs/rtic](https://github.com/rtic-rs/rtic) | 2.2K | ARM Cortex-M实时调度框架 |
-| [chrisneagu/FTC-Skystone](https://github.com/FTC-Tech-Team/FTC-Skystone) | 273 | 机器人控制SDK，含电源管理参考 |
 
 ### 2. 性能分析工具
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
 | [perf-tools/linux-perf](https://github.com/torvalds/linux/tree/master/tools/perf) | - | Linux官方性能分析工具 |
-| [bracketbot/energy-profiler](https://github.com/bracketbot/energy-profiler) | 156 | 嵌入式系统能耗分析 |
 
 ### 3. 移动端功耗优化
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [ARM-software/power-trace](https://github.com/ARM-software/power-trace) | 89 | ARM功耗追踪框架 |
 | [RohmSemiconductor/Linux-Kernel-PMIC-Drivers](https://github.com/RohmSemiconductor/Linux-Kernel-PMIC-Drivers) | 2 | ROHM PMIC驱动 |
 
 ---

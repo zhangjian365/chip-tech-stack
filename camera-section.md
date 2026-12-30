@@ -416,7 +416,6 @@ static int isp_enable_compression(struct isp_dev *isp, bool enable) {
 | 项目 | Stars | 说明 |
 |------|-------|------|
 | [torvalds/linux](https://github.com/torvalds/linux) | ⭐222K | V4L2 子系统 |
-| [msm_media_driver](https://github.com/andersson/msm_media_driver) | ⭐1.2K | 高通视频驱动 |
 | [mediatek_camera](https://github.com/mediatek-labs/blocklyduino-for-linkit) | - | 联发科 Camera |
 
 ### 文档
