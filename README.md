@@ -28,7 +28,7 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [torvalds/linux](https://github.com/torvalds/linux) | ⭐222K | Linux 内核主分支 |
+| [torvalds/linux](https://github.com/torvalds/linux) | ⭐258.4K | Linux 内核主分支 |
 | [linux-stable](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git) | - | 稳定分支 |
 | [ARM64 Linux](https://git.kernel.org/pub/scm/linux/kernel/git/arm64/linux.git) | - | ARM64 架构专用分支 |
 
@@ -61,8 +61,8 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [0voice/kernel_new_features](https://github.com/0voice/kernel_new_features) | ⭐1.8K | Linux 内核新特性深挖 |
-| [linux-test-project/ltp](https://github.com/linux-test-project/ltp) | ⭐2.5K | Linux 测试项目 |
+| [0voice/kernel_new_features](https://github.com/0voice/kernel_new_features) | ⭐1.9K | Linux 内核新特性深挖 |
+| [linux-test-project/ltp](https://github.com/linux-test-project/ltp) | ⭐2.6K | Linux 测试项目 |
 
 ---
 
@@ -72,7 +72,7 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [ARM-software/arm-trusted-firmware](https://github.com/ARM-software/arm-trusted-firmware) | ⭐2.1K | TF-A 官方镜像，Secure Monitor |
+| [ARM-software/arm-trusted-firmware](https://github.com/ARM-software/arm-trusted-firmware) | ⭐2.3K | TF-A 官方镜像，Secure Monitor |
 | [ARM-software/tf-a-tests](https://github.com/ARM-software/tf-a-tests) | - | TF-A 测试套件 |
 | [ARM-software/arm-trusted-firmware/wiki](https://github.com/ARM-software/arm-trusted-firmware/wiki) | - | 官方文档 |
 
@@ -100,23 +100,23 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [ARM-software/abi-aa](https://github.com/ARM-software/abi-aa) | ⭐1.2K | ARM ABI 规范 |
-| [ARM-software/optimized-routines](https://github.com/ARM-software/optimized-routines) | ⭐685 | ARM 优化库函数 |
-| [ARM-software/ComputeLibrary](https://github.com/ARM-software/ComputeLibrary) | ⭐3.1K | CPU/GPU 计算库 (SIMD/NEON) |
+| [ARM-software/abi-aa](https://github.com/ARM-software/abi-aa) | ⭐1.3K | ARM ABI 规范 |
+| [ARM-software/optimized-routines](https://github.com/ARM-software/optimized-routines) | ⭐739 | ARM 优化库函数 |
+| [ARM-software/ComputeLibrary](https://github.com/ARM-software/ComputeLibrary) | ⭐3.2K | CPU/GPU 计算库 (SIMD/NEON) |
 
 ### CMSIS 系列
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [ARM-software/CMSIS_5](https://github.com/ARM-software/CMSIS_5) | ⭐1.5K | CMSIS v5 开发库 |
-| [ARM-software/CMSIS-DSP](https://github.com/ARM-software/CMSIS-DSP) | ⭐953 | DSP 计算库 |
-| [ARM-software/Arm-2D](https://github.com/ARM-software/Arm-2D) | ⭐396 | 2D 图形库 (Cortex-M) |
+| [ARM-software/CMSIS_5](https://github.com/ARM-software/CMSIS_5) | ⭐1.6K | CMSIS v5 开发库 |
+| [ARM-software/CMSIS-DSP](https://github.com/ARM-software/CMSIS-DSP) | ⭐1.1K | DSP 计算库 |
+| [ARM-software/Arm-2D](https://github.com/ARM-software/Arm-2D) | ⭐431 | 2D 图形库 (Cortex-M) |
 
 ### SIMD/NEON
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [simd-everywhere/simde](https://github.com/simd-everywhere/simde) | ⭐2.9K | SIMD 指令集跨平台实现 |
+| [simd-everywhere/simde](https://github.com/simd-everywhere/simde) | ⭐3.2K | SIMD 指令集跨平台实现 |
 
 ### 🔥 核心技术价值
 
@@ -139,16 +139,16 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [llvm/llvm-project](https://github.com/llvm/llvm-project) | ⭐37K | LLVM 编译器，ARM 后端优化 |
-| [gcc-mirror/gcc](https://github.com/gcc-mirror/gcc) | ⭐10K | GCC 编译器 |
+| [llvm/llvm-project](https://github.com/llvm/llvm-project) | ⭐42K | LLVM 编译器，ARM 后端优化 |
+| [gcc-mirror/gcc](https://github.com/gcc-mirror/gcc) | ⭐11.5K | GCC 编译器 |
 | [ARM-software/arm-toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain) | - | ARM 官方工具链 |
 
 ### 嵌入式开发
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [xpack-dev-tools/arm-none-eabi-gcc-xpack](https://github.com/xpack-dev-tools/arm-none-eabi-gcc-xpack) | ⭐266 | ARM 嵌入式 GCC 发行版 |
-| [libopencm3/libopencm3](https://github.com/libopencm3/libopencm3) | ⭐3.5K | ARM Cortex-M 开源库 |
+| [xpack-dev-tools/arm-none-eabi-gcc-xpack](https://github.com/xpack-dev-tools/arm-none-eabi-gcc-xpack) | ⭐314 | ARM 嵌入式 GCC 发行版 |
+| [libopencm3/libopencm3](https://github.com/libopencm3/libopencm3) | ⭐3.7K | ARM Cortex-M 开源库 |
 
 ---
 
@@ -186,7 +186,7 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) | ⭐7.4K | 用户态自动调频 |
+| [auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) | ⭐7.9K | 用户态自动调频 |
 
 ### 🔥 核心技术价值
 
@@ -213,8 +213,8 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [ARM-software/ML-KWS-for-MCU](https://github.com/ARM-software/ML-KWS-for-MCU) | ⭐1.2K | 关键词识别 (Cortex-M) |
-| [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | ⭐4.4K | 移动端 AI 引擎 |
+| [ARM-software/ML-KWS-for-MCU](https://github.com/ARM-software/ML-KWS-for-MCU) | ⭐1.3K | 关键词识别 (Cortex-M) |
+| [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | ⭐15.7K | 移动端 AI 引擎 |
 | [tensorflow/tflite-micro](https://github.com/tensorflow/tflite-micro) | - | TensorFlow Lite Micro |
 
 ### AI 辅助调度趋势
@@ -316,7 +316,7 @@ Sensor RAW → BLC → Demosaic → AWB → AEC → 降噪 → 锐化 → Gamma 
 | [Mesa3D/mesa](https://github.com/Mesa3D/mesa) | ⭐5.3K | 开源 GL/Vulkan 实现 |
 | [wayland-project/weston](https://github.com/wayland-project/weston) | ⭐1.5K | Wayland 合成器参考 |
 | [drm_hwcomposer](https://github.com/dinghuang/drm_hwcomposer) | - | Android HWComposer |
-| [ai-games/angle](https://github.com/google/angle) | ⭐7.2K | ANGLE GLES→Vulkan/Metal |
+| [ai-games/angle](https://github.com/google/angle) | ⭐4.2K | ANGLE GLES→Vulkan/Metal |
 
 ### Linux 图形栈架构
 
@@ -424,7 +424,7 @@ drmModeSetCrtc(drm_fd, crtc_id, fb_id, 0, 0,
 | 项目 | Stars | 说明 |
 |------|-------|------|
 | [AOSP](https://source.android.com/) | - | Android 开源项目 |
-| [android/architecture-samples](https://github.com/android/architecture-samples) | ⭐45K | 架构示例 |
+| [android/architecture-samples](https://github.com/android/architecture-samples) | ⭐45.9K | 架构示例 |
 
 ### HAL/驱动层
 
@@ -447,7 +447,7 @@ drmModeSetCrtc(drm_fd, crtc_id, fb_id, 0, 0,
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [OP-TEE/optee_os](https://github.com/OP-TEE/optee_os) | ⭐1.4K | 开源 TEE OS |
+| [OP-TEE/optee_os](https://github.com/OP-TEE/optee_os) | ⭐2K | 开源 TEE OS |
 | [OP-TEE/optee_client](https://github.com/OP-TEE/optee_client) | - | TEE 客户端库 |
 
 ### 安全机制
@@ -592,22 +592,22 @@ openclaw/
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [unicorn-engine/unicorn](https://github.com/unicorn-engine/unicorn) | ⭐8.8K | CPU 模拟器框架 |
+| [unicorn-engine/unicorn](https://github.com/unicorn-engine/unicorn) | ⭐9.7K | CPU 模拟器框架 |
 | [qemu/qemu](https://github.com/qemu/qemu) | ⭐10K+ | 全系统模拟器 |
 
 ### 逆向分析
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [capstone-engine/capstone](https://github.com/capstone-engine/capstone) | ⭐8.5K | 反汇编框架 |
+| [capstone-engine/capstone](https://github.com/capstone-engine/capstone) | ⭐9.3K | 反汇编框架 |
 | [keystone-engine/keystone](https://github.com/keystone-engine/keystone) | - | 汇编框架 |
 | https://asahilinux.org/docs/platform/feature-support/m1/#m1-devices //苹果M1系列功耗优化分析
 ### 调试工具
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [stlink-org/stlink](https://github.com/stlink-org/stlink) | ⭐5K | STM32 调试工具 |
-| [Dr-Noob/cpufetch](https://github.com/Dr-Noob/cpufetch) | ⭐2.1K | CPU 信息获取 |
+| [stlink-org/stlink](https://github.com/stlink-org/stlink) | ⭐5.3K | STM32 调试工具 |
+| [Dr-Noob/cpufetch](https://github.com/Dr-Noob/cpufetch) | ⭐2.2K | CPU 信息获取 |
 
 ---
 
