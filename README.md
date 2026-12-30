@@ -311,7 +311,7 @@ Sensor RAW → BLC → Demosaic → AWB → AEC → 降噪 → 锐化 → Gamma 
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [mesa/mesa](https://gitlab.freedesktop.org/mesa/mesa) | ⭐708 | 开源 GL/Vulkan 实现（已迁 GitLab） |
+| [mesa/mesa](https://gitlab.freedesktop.org/mesa/mesa) | ⭐709 | 开源 GL/Vulkan 实现（已迁 GitLab） |
 | [wayland/weston](https://gitlab.freedesktop.org/wayland/weston) | ⭐136 | Wayland 合成器参考（已迁 GitLab） |
 | [ai-games/angle](https://github.com/google/angle) | ⭐4.2K | ANGLE GLES→Vulkan/Metal |
 
@@ -665,8 +665,8 @@ openclaw/
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [torvalds/linux](https://github.com/torvalds/linux) | 222K | Linux内核主分支，含EAS/Schedutil |
-| [rtic-rs/rtic](https://github.com/rtic-rs/rtic) | 2.2K | ARM Cortex-M实时调度框架 |
+| [torvalds/linux](https://github.com/torvalds/linux) | 258.4K | Linux内核主分支，含EAS/Schedutil |
+| [rtic-rs/rtic](https://github.com/rtic-rs/rtic) | 2.5K | ARM Cortex-M实时调度框架 |
 
 ### 2. 性能分析工具
 
