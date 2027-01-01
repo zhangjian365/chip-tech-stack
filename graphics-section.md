@@ -403,9 +403,8 @@ static int mali_devfreq_target(struct device *dev,
 | 项目 | Stars | 说明 |
 |------|-------|------|
 | [torvalds/linux](https://github.com/torvalds/linux) | ⭐258.4K | 内核 DRM/KMS |
-| [Mesa3D/mesa](https://github.com/Mesa3D/mesa) | ⭐5.3K | GL/Vulkan 实现 |
-| [wayland-project/weston](https://github.com/wayland-project/weston) | ⭐1.5K | Wayland 合成器参考实现 |
-| [MaliGraphics/mali](https://github.com/MaliGraphics/mali-kernel) | - | Mali 驱动源码分析 |
+| [mesa/mesa](https://gitlab.freedesktop.org/mesa/mesa) | ⭐709 | GL/Vulkan 实现（已迁 GitLab） |
+| [wayland/weston](https://gitlab.freedesktop.org/wayland/weston) | ⭐136 | Wayland 合成器参考实现（已迁 GitLab） |
 
 ### 调试工具
 
