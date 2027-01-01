@@ -61,7 +61,6 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [0voice/kernel_new_features](https://github.com/0voice/kernel_new_features) | ⭐1.9K | Linux 内核新特性深挖 |
 | [linux-test-project/ltp](https://github.com/linux-test-project/ltp) | ⭐2.6K | Linux 测试项目 |
 
 ---
@@ -107,8 +106,9 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [ARM-software/CMSIS_5](https://github.com/ARM-software/CMSIS_5) | ⭐1.6K | CMSIS v5 开发库 |
+| [ARM-software/CMSIS_6](https://github.com/ARM-software/CMSIS_6) | ⭐501 | CMSIS v6 开发库 |
 | [ARM-software/CMSIS-DSP](https://github.com/ARM-software/CMSIS-DSP) | ⭐1.1K | DSP 计算库 |
+| [ARM-software/CMSIS-NN](https://github.com/ARM-software/CMSIS-NN) | ⭐472 | NN 计算库 |
 | [ARM-software/Arm-2D](https://github.com/ARM-software/Arm-2D) | ⭐431 | 2D 图形库 (Cortex-M) |
 
 ### SIMD/NEON
@@ -212,7 +212,6 @@
 
 | 项目 | Stars | 说明 |
 |------|-------|------|
-| [ARM-software/ML-KWS-for-MCU](https://github.com/ARM-software/ML-KWS-for-MCU) | ⭐1.3K | 关键词识别 (Cortex-M) |
 | [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | ⭐15.7K | 移动端 AI 引擎 |
 | [tensorflow/tflite-micro](https://github.com/tensorflow/tflite-micro) | - | TensorFlow Lite Micro |
 
@@ -228,9 +227,7 @@
 
 ### 核心仓库
 
-| 项目 | Stars | 说明 |
-|------|-------|------|
-| [mediatek_camera](https://github.com/mediatek-labs/blocklyduino-for-linkit) | - | 联发科 Camera |
+> Camera 技术栈详细内容见 [camera-section.md](camera-section.md)
 
 ### Linux V4L2 子系统
 
@@ -604,7 +601,7 @@ openclaw/
 | 项目 | Stars | 说明 |
 |------|-------|------|
 | [stlink-org/stlink](https://github.com/stlink-org/stlink) | ⭐5.3K | STM32 调试工具 |
-| [Dr-Noob/cpufetch](https://github.com/Dr-Noob/cpufetch) | ⭐2.2K | CPU 信息获取 |
+| [htop-dev/htop](https://github.com/htop-dev/htop) | ⭐8.5K | 进程/CPU 信息查看 |
 
 ---
 
